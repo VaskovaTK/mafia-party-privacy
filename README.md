@@ -1,7 +1,7 @@
 # Privacy Policy
 
 Mafia Party Game: Offline
-Last updated: 20 December 2026
+Last updated: 24 December 2026
 
 ## Contact
 
@@ -13,7 +13,7 @@ The app has no registration and no accounts. It does not ask for your name, e-ma
 
 ## 2. What Stays On Your Phone
 
-The app stores on the device only: your settings (sound, vibration, language, difficulty, the chosen table look), the game you are in the middle of, and whether the full version has been purchased. This is kept in the app's private storage, is not readable by other apps, and is deleted completely when you uninstall the app.
+The app stores on the device only: your settings (sound, language, difficulty, the chosen table look), the nickname you type for yourself at the table and the count of games you played and won under it, the game you are in the middle of, and whether the full version has been purchased. The nickname is whatever you type - it is never checked, never sent anywhere and never linked to you. All of this is kept in the app's private storage, is not readable by other apps, and is deleted completely when you uninstall the app.
 
 ## 3. Advertising (Google Admob)
 
@@ -29,7 +29,7 @@ No analytics. No crash reporting. No third-party trackers besides the Google ser
 
 ## 6. Permissions The App Asks For
 
-Internet and network state - to load ads and to talk to Google Play about a purchase. Vibration - for the short buzz when you tap and when a player leaves the table. Advertising ID and billing - for the two Google services above. The game itself works offline; only ads and purchases need a connection.
+Internet and network state - to load ads and to talk to Google Play about a purchase. Advertising ID and billing - for the two Google services above. The app asks for nothing else: no vibration, no storage, no location. The game itself works offline; only ads and purchases need a connection.
 
 ## 7. Children
 
